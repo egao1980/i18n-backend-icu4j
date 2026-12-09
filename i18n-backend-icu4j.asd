@@ -1,7 +1,7 @@
 (defsystem "i18n-backend-icu4j"
   :version "0.1.1"
   :description "i18n-protocol backend over cl-stack-icu4j (ICU4J / ABCL)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("i18n-protocol" "cl-stack-icu4j")
   :serial t
